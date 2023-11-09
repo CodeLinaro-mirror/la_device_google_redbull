@@ -30,9 +30,6 @@ PRODUCT_SOONG_NAMESPACES += \
     device/google/redbull \
     hardware/qcom/sm7250 \
     system/chre/host/hal_generic \
-    vendor/google/airbrush/floral \
-    vendor/google/biometrics/face/florence \
-    vendor/google/darwinn \
     hardware/qcom/sm7250/display \
     vendor/google/camera \
     vendor/qcom/sm7250 \
@@ -435,7 +432,7 @@ PRODUCT_PACKAGES += \
 
 # NFC and Secure Element packages
 PRODUCT_PACKAGES += \
-    com.android.nfcservices \
+    NfcNci \
     Tag \
     SecureElement \
     android.hardware.nfc-service.st \
