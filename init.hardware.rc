@@ -81,6 +81,7 @@ on init && property:vendor.skip.init=0
     # Boot time fs tuning
     write /sys/block/sda/queue/iostats 0
     write /sys/block/sda/queue/scheduler cfq
+    write /sys/block/sda/queue/iosched/group_idle 0
     write /sys/block/sda/queue/iosched/slice_idle 0
     write /sys/block/sda/queue/nr_requests 256
 
@@ -661,6 +662,7 @@ on post-fs-data && property:persist.vendor.sys.ssr.enable_ramdumps=1 && property
     mkdir /data/vendor/wifidump 771 root system
     mkdir /data/vendor/ramdump 771 root system
     mkdir /data/vendor/ssrdump 771 root system
+    mkdir /data/vendor/ssrdump/coredump 771 root system
     mkdir /data/vendor/ssrlog  775 root system
     start vendor.ss_ramdump
 
